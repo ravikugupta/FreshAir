@@ -1,0 +1,6 @@
+{
+  "name": "ClearHearth",
+  "description": "GenAI-powered winter urban air quality assistant helping families and communities adopt low-emission routines, cleaner indoor air practices, and measurable sustainable alternatives.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
